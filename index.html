@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sonam Zangmo </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Sonam Zangmo</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Student & Future ICT Teacher</p>
+        <h2>Hello, I'm <span class="accent">Sonam Zangmo</span></h2>
+        <p class="lead">
+          I am 21 years old and a student at Samtse College of Education. I am training to become a teacher, and my dream is to be a simple and friendly ICT teacher who inspires students to learn and use technology responsibly.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn">See Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="me.jpg" alt="Photo of Sonam Zangmo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section container">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      My name is <strong>Sonam Zangmo</strong>, and I am 21 years old. I study at <strong>Samtse College of Education</strong>, preparing to become a teacher. 
+      I want to be a simple ICT teacher who encourages students to enjoy learning with technology and practice responsible use of digital tools.
+    </p>
+    <p>
+      I like working with computers, trying out new tools, and finding ways to make classrooms more engaging and useful for students.
+    </p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section container">
+    <h2 class="section-title">Education</h2>
+    <ul class="education-list">
+      <li>
+        <strong>Bachelor of Education (ICT)</strong> — Samtse College of Education. 
+        <span class="muted">2021 – Present</span>
+      </li>
+      <li>
+        <strong>High School (Jampel Higher Secondary School)</strong> — Studied ICT, practiced coding with 
+        <em>CodeMonkey</em> and beginner-level <em>Python</em>. 
+        <span class="muted">2019 – 2021</span>
+      </li>
+      <li>
+        <strong>Middle School</strong> — Started using computers for schoolwork like presentations and typing.
+      </li>
+    </ul>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section container">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Technical</h3>
+        <ul>
+          <li>HTML & CSS (simple websites)</li>
+          <li>Python (beginner level)</li>
+          <li>CodeMonkey (block programming)</li>
+          <li>Microsoft Office (Word, PowerPoint, Excel)</li>
+          <li>Google Tools (Docs, Slides, Drive)</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>Teaching</h3>
+        <ul>
+          <li>Lesson planning</li>
+          <li>ICT integration in classrooms</li>
+          <li>Basic classroom management</li>
+          <li>Teamwork and communication</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section container">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+      <article class="project">
+        <h3>Physics Project – Model Showcase</h3>
+        <p>
+          Worked with my classmates to design and create a hands-on model that demonstrated
+          key scientific concepts. This project helped me apply teamwork, creativity, and
+          problem-solving to make learning more practical and engaging.
+        </p>
+      </article>
+      <article class="project">
+        <h3>Library Management System (MySQL)</h3>
+        <p>
+          Built a database system using <strong>MySQL</strong> to manage books, members, and
+          borrowing records. The project involved designing tables, setting up relationships,
+          and writing SQL queries for tasks like search, update, and report generation.
+        </p>
+      </article>
+      <article class="project">
+        <h3>Bank Management System</h3>
+        <p>
+          Developed a simple banking system that could store customer details, manage accounts,
+          and perform transactions such as deposits and withdrawals. This project gave me
+          experience in database design and applying logical workflows in ICT.
+        </p>
+      </article>
+      <article class="project">
+        <h3>Responsible Social Media Lessons</h3>
+        <p>
+          Created a teaching plan to guide students on safe and responsible social media use,
+          encouraging digital citizenship and positive online behavior in schools.
+        </p>
+      </article>
+      <article class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          This e-portfolio website, built with HTML and CSS, to showcase my learning,
+          skills, and projects as a future ICT teacher.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section container">
+    <h2 class="section-title">Contact</h2>
+    <p>You can reach me at: 
+      <a href="mailto:08230201.sce@rub.edu.bt">08230201.sce@rub.edu.bt</a>
+    </p>
+    <form class="contact-form" action="#" method="POST" onsubmit="alert('Form is for display only.'); return false;">
+      <label>
+        <span>Your name</span>
+        <input type="text" name="name" required />
+      </label>
+      <label>
+        <span>Your email</span>
+        <input type="email" name="email" required />
+      </label>
+      <label>
+        <span>Message</span>
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sonam Zangmo — E-Portfolio</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuBtn = document.querySelector('.menu-btn');
+    const nav = document.querySelector('.nav');
+    menuBtn.addEventListener('click', () => {
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
